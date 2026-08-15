@@ -1,125 +1,262 @@
-# 🌟 Mahmud Hasan Sabbir
+# 👋 Hey, I'm Mahmud Hasan Sabbir
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;MERN+Stack+Enthusiast;Frontend+Specialist;Always+Learning+New+Tech" alt="Typing SVG" />
-</div>
+### Full-Stack Developer · MERN Stack · Frontend Specialist
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
-</div>
+<p align="left">
+  <a href="https://github.com/hassansabbir">
+    <img src="https://komarev.com/ghpvc/?username=hassansabbir&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+  </a>
+  <a href="https://github.com/hassansabbir?tab=followers">
+    <img src="https://img.shields.io/github/followers/hassansabbir?label=Followers&style=flat&color=0e75b6" alt="GitHub Followers"/>
+  </a>
+</p>
 
-## 🚀 About Mee
-
-
-
-```javascript
-const mahmud = {
-    location: "Bangladesh 🇧🇩",
-    role: "Full Stack Developer",
-    technologies: {
-        frontend: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
-        backend: ["Node.js", "Express.js", "MongoDB"],
-        tools: ["Git", "VS Code", "Postman", "Figma"]
-    },
-    currentFocus: "Building scalable web applications",
-    funFact: "I think I am funny 😄"
-};
-```
-
-🔥 **Passionate about transforming ideas into beautiful, functional websites**  
-💡 **Constantly learning and adapting to new technologies**  
-🎯 **Focused on clean code and exceptional user experiences**  
-🌈 **Bringing creativity and technical expertise to every project**
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=900&color=00D9FF&vCenter=true&width=700&lines=Building+modern+web+experiences;MERN+Stack+Developer;Frontend+%26+Full-Stack+Engineer;Turning+ideas+into+scalable+products" alt="Typing SVG" />
 
 ---
 
-## 🛠️ Tech Arsenal
+## 🚀 About Me
 
-<div align="center">
+I'm a **Full-Stack Web Developer from Bangladesh 🇧🇩** focused on building modern, responsive, and scalable web applications.
 
-### Frontend Technologies
+I enjoy turning ideas and designs into polished digital products with a strong focus on **performance, usability, clean architecture, and great user experiences**.
+
+```javascript
+const mahmud = {
+  role: "Full-Stack Developer",
+  location: "Bangladesh 🇧🇩",
+
+  stack: {
+    frontend: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
+    backend: ["Node.js", "Express.js", "MongoDB"],
+    tools: ["Git", "VS Code", "Postman", "Figma"]
+  },
+
+  currentlyLearning: [
+    "GSAP",
+    "Advanced TypeScript",
+    "Backend Architecture"
+  ],
+
+  mindset: "Build. Learn. Improve. Repeat. 🚀"
+};
+```
+
+### What I care about
+
+* ⚡ **Performance** — Fast, optimized and responsive experiences
+* 🎨 **UI/UX** — Interfaces that look good and feel intuitive
+* 🧩 **Clean Architecture** — Maintainable and scalable code
+* 🔐 **Reliable Systems** — Secure and structured backend solutions
+* 📚 **Continuous Learning** — Always exploring better technologies
+* 🤝 **Collaboration** — Building great products with great people
+
+---
+
+## 🧰 Tech Stack
+
+### Frontend
+
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,typescript,tailwind,bootstrap&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,typescript,react,nextjs,tailwind,bootstrap&theme=dark" />
 </p>
 
 ### Backend & Database
+
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase&theme=dark" />
 </p>
 
-### Tools & Platforms
+### Tools & Workflow
+
 <p>
-  <img src="https://skillicons.dev/icons?i=git,vscode,figma,postman&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vercel,netlify&theme=dark" />
 </p>
 
-</div>
+---
+
+## 💼 What I Build
+
+<table>
+<tr>
+<td width="50%">
+
+### 🌐 Modern Web Applications
+
+Responsive and interactive web applications using React, Next.js and TypeScript.
+
+</td>
+<td width="50%">
+
+### 🛒 Full-Stack Platforms
+
+End-to-end applications with authentication, APIs, databases and payment integrations.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 🎨 Interactive UI
+
+Modern interfaces with smooth animations, responsive layouts and attention to detail.
+
+</td>
+<td width="50%">
+
+### ⚙️ REST APIs & Backend
+
+Scalable backend services using Node.js, Express.js, MongoDB and modern API practices.
+
+</td>
+</tr>
+</table>
+
+---
+
+## ⭐ Featured Projects
+
+### 🌦️ WeatherCast
+
+**Modern weather application built with Next.js**
+
+* 🌍 Real-time weather information
+* 📱 Responsive interface
+* ⚡ Optimized Next.js architecture
+* 🎨 Clean and modern UI
+
+**Stack:** `Next.js` `React` `Tailwind CSS` `API`
+
+---
+
+### 🛍️ ModaBella
+
+**Modern e-commerce experience**
+
+* 🛒 Product browsing and shopping experience
+* 🔎 Dynamic product interactions
+* 📱 Responsive design
+* 🎯 User-focused interface
+
+**Stack:** `React` `JavaScript` `Tailwind CSS` `REST API`
+
+---
+
+### 🏫 School Management Platform
+
+**Modern school website and management dashboard**
+
+* 👨‍🎓 Student profiles
+* 📊 Dashboard system
+* 👨‍🏫 Staff management
+* 🖼️ Gallery and content sections
+* 📱 Fully responsive UI
+
+**Stack:** `React` `Tailwind CSS` `Ant Design`
 
 ---
 
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=hassansabbir&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassansabbir&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img 
+src="https://github-readme-stats.vercel.app/api?username=hassansabbir&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" 
+alt="Mahmud's GitHub Stats"
+height="180"
+/>
+
+<img 
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassansabbir&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" 
+alt="Top Languages"
+height="180"
+/>
+
 </div>
 
+<br/>
+
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=hassansabbir&locale=en&mode=daily&theme=tokyonight&hide_border=true&border_radius=5" alt="streak graph" />
+
+<img 
+src="https://streak-stats.demolab.com?user=hassansabbir&theme=tokyonight&hide_border=true&border_radius=8" 
+alt="GitHub Streak"
+/>
+
 </div>
+
 
 ---
 
-## 🎯 Current Focus
+## 🎯 Currently
 
-- 🌱 **Learning:** GSAP for Animation & Express for Backend
-- 💼 **Open for:** Frontend & Full Stack opportunities
-- 🤝 **Collaborate on:** React projects & open source
-- 💬 **Ask me about:** React, CSS, JavaScript, MERN Stack
+```text
+🔭 Building     → Modern Full-Stack Applications
+🌱 Learning     → GSAP · Advanced TypeScript · Backend Architecture
+💡 Exploring    → Next.js · Performance · Scalable Systems
+🤝 Open to      → Frontend & Full-Stack Opportunities
+🧑‍💻 Available   → Freelance & Collaboration
+```
 
 ---
 
-## 🌐 Connect With Me
+## 🤝 Let's Connect
 
-<div align="center">
-  
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/mahmudhasan3087)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mahmud-hasan-sabbir)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://fb.com/mahmood.sabbir.9)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/hassan_sabbir_87)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahmoodsabbir3087@gmail.com)
+<p align="left">
 
-</div>
+<a href="https://www.linkedin.com/in/mahmud-hasan-sabbir-87nsm">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://twitter.com/mahmudhasan3087">
+  <img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+
+<a href="https://facebook.com/mahmood.sabbir.9">
+  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+</a>
+
+<a href="https://instagram.com/hassan_sabbir_87">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+<a href="mailto:mahmoodsabbir3087@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</p>
 
 ---
 
 ## 📄 Resume
 
-<div align="center">
-  
-[![Resume](https://img.shields.io/badge/View_My_Resume-4285F4?style=for-the-badge&logo=google-drive&logoColor=white)](https://drive.google.com/file/d/1myvx8U6W-NbqAgU6wzystwuBvSjH1BfT/view?usp=sharing)
-
-</div>
-
----
-
-## 🎮 Fun Zone
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
-</div>
+<p align="left">
+  <a href="https://drive.google.com/file/d/1myvx8U6W-NbqAgU6wzystwuBvSjH1BfT/view?usp=sharing">
+    <img src="https://img.shields.io/badge/Download%20%2F%20View%20Resume-4285F4?style=for-the-badge&logo=google-drive&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=hassansabbir&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
-  
-  <h3>⭐ Show some love by starring my repositories!! ⭐</h3>
-  
+## 💡 Developer Philosophy
+
+> **"Great software isn't just about making things work — it's about making them work beautifully."**
+
+I believe good development sits at the intersection of **engineering, design, performance, and user experience**.
+
+---
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
-</div>
+</p>
 
----
+<p align="center">
+  <b>Thanks for visiting my profile! 👋</b>
+  <br/>
+  <sub>Feel free to explore my repositories and connect with me.</sub>
+</p>
 
-<div align="center">
-  <i>💻 "Code is like humor. When you have to explain it, it's bad." – Cory House</i>
-</div>
+<p align="center">
+  <i>⭐ If you find something useful, consider starring the repository.</i>
+</p>
