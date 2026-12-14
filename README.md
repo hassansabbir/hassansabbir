@@ -1,262 +1,226 @@
-# 👋 Hey, I'm Mahmud Hasan Sabbir
+<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:0e75b6,100:00d9ff&height=240&section=header&text=Mahmud%20Hasan%20Sabbir&fontSize=52&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Full-Stack%20Developer%20%E2%80%A2%20MERN%20Stack%20%E2%80%A2%20Frontend%20Specialist&descAlignY=58&descSize=18" width="100%" alt="Header"/>
+</p>
 
-### Full-Stack Developer · MERN Stack · Frontend Specialist
-
-<p align="left">
+<p align="center">
   <a href="https://github.com/hassansabbir">
-    <img src="https://komarev.com/ghpvc/?username=hassansabbir&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-  </a>
-  <a href="https://github.com/hassansabbir?tab=followers">
-    <img src="https://img.shields.io/github/followers/hassansabbir?label=Followers&style=flat&color=0e75b6" alt="GitHub Followers"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&multiline=false&width=720&height=50&lines=%F0%9F%91%8B+Hey%2C+I'm+Mahmud+Hasan+Sabbir;Building+modern+web+experiences+%E2%9C%A8;MERN+Stack+%C2%B7+Next.js+%C2%B7+TypeScript;Turning+ideas+into+scalable+products+%F0%9F%9A%80" alt="Typing SVG"/>
   </a>
 </p>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=900&color=00D9FF&vCenter=true&width=700&lines=Building+modern+web+experiences;MERN+Stack+Developer;Frontend+%26+Full-Stack+Engineer;Turning+ideas+into+scalable+products" alt="Typing SVG" />
-
----
-
-## 🚀 About Me
-
-I'm a **Full-Stack Web Developer from Bangladesh 🇧🇩** focused on building modern, responsive, and scalable web applications.
-
-I enjoy turning ideas and designs into polished digital products with a strong focus on **performance, usability, clean architecture, and great user experiences**.
-
-```javascript
-const mahmud = {
-  role: "Full-Stack Developer",
-  location: "Bangladesh 🇧🇩",
-
-  stack: {
-    frontend: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
-    backend: ["Node.js", "Express.js", "MongoDB"],
-    tools: ["Git", "VS Code", "Postman", "Figma"]
-  },
-
-  currentlyLearning: [
-    "GSAP",
-    "Advanced TypeScript",
-    "Backend Architecture"
-  ],
-
-  mindset: "Build. Learn. Improve. Repeat. 🚀"
-};
-```
-
-### What I care about
-
-* ⚡ **Performance** — Fast, optimized and responsive experiences
-* 🎨 **UI/UX** — Interfaces that look good and feel intuitive
-* 🧩 **Clean Architecture** — Maintainable and scalable code
-* 🔐 **Reliable Systems** — Secure and structured backend solutions
-* 📚 **Continuous Learning** — Always exploring better technologies
-* 🤝 **Collaboration** — Building great products with great people
-
----
-
-## 🧰 Tech Stack
-
-### Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,typescript,react,nextjs,tailwind,bootstrap&theme=dark" />
+<p align="center">
+  <a href="https://github.com/hassansabbir"><img src="https://komarev.com/ghpvc/?username=hassansabbir&label=PROFILE+VIEWS&color=00d9ff&style=for-the-badge&labelColor=0d1117" alt="Profile Views"/></a>
+  <a href="https://github.com/hassansabbir?tab=followers"><img src="https://img.shields.io/github/followers/hassansabbir?label=FOLLOWERS&style=for-the-badge&color=0e75b6&labelColor=0d1117&logo=github" alt="Followers"/></a>
+  <img src="https://img.shields.io/badge/OPEN%20TO-WORK-00d9ff?style=for-the-badge&labelColor=0d1117" alt="Open to work"/>
 </p>
 
-### Backend & Database
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase&theme=dark" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/mahmud-hasan-sabbir-87nsm"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://twitter.com/mahmudhasan3087"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"/></a>
+  <a href="https://facebook.com/mahmood.sabbir.9"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"/></a>
+  <a href="https://instagram.com/hassan_sabbir_87"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="mailto:mahmoodsabbir3087@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://drive.google.com/file/d/1myvx8U6W-NbqAgU6wzystwuBvSjH1BfT/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-4285F4?style=flat-square&logo=google-drive&logoColor=white" alt="Resume"/></a>
 </p>
 
-### Tools & Workflow
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vercel,netlify&theme=dark" />
-</p>
-
----
-
-## 💼 What I Build
+<!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30"/> About Me
 
 <table>
 <tr>
-<td width="50%">
+<td width="58%" valign="top">
 
-### 🌐 Modern Web Applications
+I'm a **Full-Stack Web Developer from Bangladesh 🇧🇩** who loves turning ideas and designs into polished, fast and scalable digital products.
 
-Responsive and interactive web applications using React, Next.js and TypeScript.
+My focus sits where **engineering meets design** — clean architecture, smooth interactions and interfaces people actually enjoy using.
 
-</td>
-<td width="50%">
-
-### 🛒 Full-Stack Platforms
-
-End-to-end applications with authentication, APIs, databases and payment integrations.
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### 🎨 Interactive UI
-
-Modern interfaces with smooth animations, responsive layouts and attention to detail.
+- 🔭 **Building** → modern full-stack applications
+- 🌱 **Learning** → GSAP · Advanced TypeScript · Backend Architecture
+- 💡 **Exploring** → Next.js performance & scalable systems
+- 🤝 **Open to** → Frontend & Full-Stack roles
+- 🧑‍💻 **Available** → Freelance & collaboration
+- ⚡ **Motto** → *Build. Learn. Improve. Repeat.*
 
 </td>
-<td width="50%">
+<td width="42%" valign="top">
 
-### ⚙️ REST APIs & Backend
-
-Scalable backend services using Node.js, Express.js, MongoDB and modern API practices.
+```ts
+const mahmud = {
+  role: "Full-Stack Developer",
+  location: "Bangladesh 🇧🇩",
+  stack: {
+    frontend: ["React", "Next.js",
+               "TypeScript", "Tailwind"],
+    backend:  ["Node.js", "Express",
+               "MongoDB"],
+    tools:    ["Git", "Figma",
+               "Postman", "VS Code"],
+  },
+  learning: ["GSAP", "Adv. TS",
+             "Backend Architecture"],
+  mindset: "Build. Learn. Improve. 🚀",
+};
+```
 
 </td>
 </tr>
 </table>
 
----
+<!-- ═══════════════════════════ VALUES ═══════════════════════════ -->
+## 🎯 What I Care About
 
+<p align="center">
+  <img src="https://img.shields.io/badge/⚡_Performance-0d1117?style=for-the-badge&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/🎨_UI%2FUX-0d1117?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/🧩_Clean_Architecture-0d1117?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/🔐_Reliable_Systems-0d1117?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/📚_Continuous_Learning-0d1117?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/🤝_Collaboration-0d1117?style=for-the-badge"/>
+</p>
+
+<!-- ═══════════════════════════ TECH STACK ═══════════════════════════ -->
+## 🧰 Tech Stack
+
+<div align="center">
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap&theme=dark" />
+
+**Backend & Database**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase&theme=dark" />
+
+**Tools & Workflow**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vercel,netlify&theme=dark" />
+
+</div>
+
+<!-- ═══════════════════════════ WHAT I BUILD ═══════════════════════════ -->
+## 💼 What I Build
+
+<table>
+<tr>
+<td width="50%" align="center">
+<h3>🌐 Modern Web Apps</h3>
+Responsive, interactive applications with <b>React</b>, <b>Next.js</b> and <b>TypeScript</b>.
+</td>
+<td width="50%" align="center">
+<h3>🛒 Full-Stack Platforms</h3>
+End-to-end products with <b>auth</b>, <b>APIs</b>, <b>databases</b> and <b>payments</b>.
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<h3>🎨 Interactive UI</h3>
+Smooth animations, pixel-perfect layouts and obsessive attention to detail.
+</td>
+<td width="50%" align="center">
+<h3>⚙️ REST APIs & Backend</h3>
+Scalable services with <b>Node.js</b>, <b>Express</b>, <b>MongoDB</b> and modern API practices.
+</td>
+</tr>
+</table>
+
+<!-- ═══════════════════════════ PROJECTS ═══════════════════════════ -->
 ## ⭐ Featured Projects
 
+<table>
+<tr>
+<td width="33%" valign="top">
+
 ### 🌦️ WeatherCast
+*Modern weather app built with Next.js*
 
-**Modern weather application built with Next.js**
+- 🌍 Real-time weather data
+- 📱 Fully responsive
+- ⚡ Optimized architecture
+- 🎨 Clean, modern UI
 
-* 🌍 Real-time weather information
-* 📱 Responsive interface
-* ⚡ Optimized Next.js architecture
-* 🎨 Clean and modern UI
+<img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react"/>
+<img src="https://img.shields.io/badge/Tailwind-0F172A?style=flat-square&logo=tailwindcss"/>
 
-**Stack:** `Next.js` `React` `Tailwind CSS` `API`
-
----
+</td>
+<td width="33%" valign="top">
 
 ### 🛍️ ModaBella
+*Modern e-commerce experience*
 
-**Modern e-commerce experience**
+- 🛒 Smooth shopping flow
+- 🔎 Dynamic product interactions
+- 📱 Responsive design
+- 🎯 User-focused interface
 
-* 🛒 Product browsing and shopping experience
-* 🔎 Dynamic product interactions
-* 📱 Responsive design
-* 🎯 User-focused interface
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react"/>
+<img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript"/>
+<img src="https://img.shields.io/badge/REST_API-0e75b6?style=flat-square"/>
 
-**Stack:** `React` `JavaScript` `Tailwind CSS` `REST API`
+</td>
+<td width="33%" valign="top">
 
----
+### 🏫 School Platform
+*School website & management dashboard*
 
-### 🏫 School Management Platform
+- 👨‍🎓 Student profiles
+- 📊 Dashboard system
+- 👨‍🏫 Staff management
+- 🖼️ Gallery & content
 
-**Modern school website and management dashboard**
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react"/>
+<img src="https://img.shields.io/badge/Ant_Design-0170FE?style=flat-square&logo=antdesign&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind-0F172A?style=flat-square&logo=tailwindcss"/>
 
-* 👨‍🎓 Student profiles
-* 📊 Dashboard system
-* 👨‍🏫 Staff management
-* 🖼️ Gallery and content sections
-* 📱 Fully responsive UI
+</td>
+</tr>
+</table>
 
-**Stack:** `React` `Tailwind CSS` `Ant Design`
-
----
-
+<!-- ═══════════════════════════ ANALYTICS ═══════════════════════════ -->
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img 
-src="https://github-readme-stats.vercel.app/api?username=hassansabbir&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" 
-alt="Mahmud's GitHub Stats"
-height="180"
-/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=hassansabbir&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=00d9ff&icon_color=00d9ff" alt="GitHub Stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassansabbir&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0d1117&title_color=00d9ff" alt="Top Languages"/>
 
-<img 
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassansabbir&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" 
-alt="Top Languages"
-height="180"
-/>
+<img src="https://streak-stats.demolab.com?user=hassansabbir&theme=tokyonight&hide_border=true&border_radius=10&background=0d1117&ring=00d9ff&fire=00d9ff&currStreakLabel=00d9ff" alt="GitHub Streak"/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hassansabbir&bg_color=0d1117&color=00d9ff&line=0e75b6&point=ffffff&area=true&area_color=00d9ff&hide_border=true&custom_title=Contribution%20Activity" alt="Activity Graph"/>
 
 </div>
 
-<br/>
+<!-- ═══════════════════════════ SNAKE ═══════════════════════════ -->
+## 🐍 Contribution Snake
 
-<div align="center">
-
-<img 
-src="https://streak-stats.demolab.com?user=hassansabbir&theme=tokyonight&hide_border=true&border_radius=8" 
-alt="GitHub Streak"
-/>
-
-</div>
-
-
----
-
-## 🎯 Currently
-
-```text
-🔭 Building     → Modern Full-Stack Applications
-🌱 Learning     → GSAP · Advanced TypeScript · Backend Architecture
-💡 Exploring    → Next.js · Performance · Scalable Systems
-🤝 Open to      → Frontend & Full-Stack Opportunities
-🧑‍💻 Available   → Freelance & Collaboration
-```
-
----
-
-## 🤝 Let's Connect
-
-<p align="left">
-
-<a href="https://www.linkedin.com/in/mahmud-hasan-sabbir-87nsm">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="https://twitter.com/mahmudhasan3087">
-  <img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" />
-</a>
-
-<a href="https://facebook.com/mahmood.sabbir.9">
-  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
-</a>
-
-<a href="https://instagram.com/hassan_sabbir_87">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-
-<a href="mailto:mahmoodsabbir3087@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassansabbir/hassansabbir/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hassansabbir/hassansabbir/output/github-contribution-grid-snake.svg" />
+    <img alt="Snake eating contributions" src="https://raw.githubusercontent.com/hassansabbir/hassansabbir/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
 </p>
 
----
-
-## 📄 Resume
-
-<p align="left">
-  <a href="https://drive.google.com/file/d/1myvx8U6W-NbqAgU6wzystwuBvSjH1BfT/view?usp=sharing">
-    <img src="https://img.shields.io/badge/Download%20%2F%20View%20Resume-4285F4?style=for-the-badge&logo=google-drive&logoColor=white" />
-  </a>
-</p>
-
----
-
+<!-- ═══════════════════════════ PHILOSOPHY ═══════════════════════════ -->
 ## 💡 Developer Philosophy
 
-> **"Great software isn't just about making things work — it's about making them work beautifully."**
-
-I believe good development sits at the intersection of **engineering, design, performance, and user experience**.
-
----
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=4500&pause=1200&color=8B949E&center=true&vCenter=true&width=820&lines=%22Great+software+isn't+just+about+making+things+work+%E2%80%94;it's+about+making+them+work+beautifully.%22" alt="Philosophy"/>
 </p>
 
 <p align="center">
-  <b>Thanks for visiting my profile! 👋</b>
-  <br/>
-  <sub>Feel free to explore my repositories and connect with me.</sub>
+  Good development lives at the intersection of <b>engineering</b>, <b>design</b>, <b>performance</b> and <b>user experience</b>.
+</p>
+
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+<p align="center">
+  <b>Thanks for stopping by! 👋</b><br/>
+  <sub>Explore my repositories, and if something helps you — drop a ⭐</sub>
 </p>
 
 <p align="center">
-  <i>⭐ If you find something useful, consider starring the repository.</i>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d9ff,60:0e75b6,100:0d1117&height=130&section=footer" width="100%" alt="Footer"/>
 </p>
